@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>for reen</title>
+    <meta name="description" content="A stargazer lily drawn from thousands of tiny repeated words: mait loves reen." />
+    <meta name="theme-color" content="#0b0a12" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0a12'/%3E%3Cpath d='M16 25c-1-1-9-6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-8 11-9 12z' fill='%23ec5a86'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Cormorant+SC:wght@300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="bg" aria-hidden="true"></canvas>
+      <canvas
+        id="lily"
+        role="img"
+        tabindex="0"
+        aria-label="An animated stargazer lily on a dark night background, drawn entirely from thousands of tiny repeated words reading ‘mait loves reen’."
+        aria-describedby="lily-desc"
+      ></canvas>
+      <div id="lily-desc" class="visually-hidden">
+        <p>
+          A single large stargazer lily seen from slightly above, rising from still dark water under a night sky of tiny word-stars and a soft moon made of rings of text. Six petals open into a star: ivory at the
+          edges, blushing to rose and deep pink toward the throat, with a pale green stripe and tiny heart-shaped
+          speckles near the centre. Six saffron stamens and a pale green pistil rise from the middle, and a sage
+          green stem with three slender leaves curves down out of view. Every line of the flower is made of the
+          words “mait loves reen”, written thousands of times along the petal veins.
+        </p>
+        <p>
+          Move the pointer to ripple the words, click to send a bloom pulse, double-click to scatter and
+          reassemble the flower, hold the space bar or press and hold to close it into a bud, and scroll or
+          pinch to zoom in until the words become readable. Clicking the water sends out rings of words.
+        </p>
+      </div>
+      <div class="mist" aria-hidden="true"></div>
+      <canvas id="overlay" aria-hidden="true"></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <p class="hint" aria-hidden="true">scroll to look closer</p>
+      <p class="caption">for reen</p>
+
+      <nav class="controls" aria-label="Artwork controls">
+        <button type="button" data-action="sound" aria-label="Sound" aria-pressed="false" title="Sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" />
+            <path class="on" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+            <path class="off" d="M16 9.5l5 5M21 9.5l-5 5" />
+          </svg>
+        </button>
+        <button type="button" data-action="theme" aria-label="Morning theme" aria-pressed="false" title="Theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="on" d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" />
+            <g class="off"><circle cx="12" cy="12" r="3.6" /><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6" /></g>
+          </svg>
+        </button>
+        <button type="button" data-action="replay" aria-label="Replay bloom" title="Replay bloom">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12a7 7 0 1 0 2.1-5" />
+            <path d="M6.5 3.5v4h4" />
+          </svg>
+        </button>
+      </nav>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

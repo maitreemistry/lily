@@ -1,0 +1,13 @@
+{
+  "name": "mait-loves-reen",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A lily drawn from thousands of tiny phrases.",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "dev": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/serve.js dist 4173"
+  }
+}
